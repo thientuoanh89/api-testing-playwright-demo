@@ -1,0 +1,14 @@
+{
+  "name": "api-testing-playwright-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright API testing demo for auth, products, and negative cases.",
+  "scripts": {
+    "test": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.54.0",
+    "typescript": "^5.8.0"
+  }
+}
